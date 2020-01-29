@@ -1,0 +1,13 @@
+
+* Do
+
+1. Drop these two files in "/fallback/BGAnimations/" (so the tool loads in all your themes) or in "/*theme*/BGAnimations/" (specific theme)
+
+
+
+* Do not
+
+Files from the original theme shouldn't be replaced.
+
+If you have to, you will have to modify ScreenOptions decorations file and add the BGA-RM-Tool.lua file as an additional actor using LoadActor().
+
