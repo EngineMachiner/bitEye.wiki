@@ -7,7 +7,7 @@
 
 * Do not
 
-Replace. Files from the original theme shouldn't be replaced.
+Do not replace Files from the original theme.
 
-If you have to, you will have to modify ScreenOptions decorations file and add the BGA-RM-Tool.lua file as an additional actor using LoadActor().
+If you have to, you will have to modify ScreenOptions overlay file and add the BGA-RM-Tool.lua file as an additional actor using LoadActor().
 
