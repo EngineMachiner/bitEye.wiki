@@ -2,7 +2,7 @@
 * Do
 
 
-1. Copy _fallback and replace it if you want the feature to appear in all themes. If you want it to be per theme, you have to add it carefully without replacing the actual theme files.
+1. Copy _fallback if you want the feature to appear in all themes. If you want it to be per theme, you have to add it carefully without replacing the actual theme files.
 
 
 2. Copy/Replace the Scripts folder in your StepMania 5 folder.
@@ -10,6 +10,5 @@
 
 
 * Do not
-
 
 Do not replace files. Neither from  the downloads nor from the theme you're copying this.
