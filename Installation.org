@@ -1,9 +1,8 @@
 
 * Do
 
-
-1. Copy _fallback/BGAnimations if you want the feature to appear in all themes. If you want it to be per theme, you have to change the name of the files and use LoadActor().
-
+1. Copy BGAnimations contents to _fallback/BGAnimations if you want the feature to appear in all themes. 
+If you want it to be per theme, you have to change the name of the files and use LoadActor().
 
 2. Unzip the Scripts folder in your StepMania 5 folder.
 
