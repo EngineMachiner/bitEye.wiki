@@ -1,11 +1,10 @@
 
 * Do
 
-1. Copy BGAnimations contents to _fallback/BGAnimations if you want the feature to appear in all themes. 
-If you want it to be per theme, you have to change the name of the files and use LoadActor().
+1. Unzip the BGAnimations contents to _fallback/BGAnimations if you want it to appear in all themes. 
+If you want it to be per theme or to customize something (if you know what you're doing), you can use the bitEye.Spawn() function.
 
 2. Unzip the Scripts folder in your StepMania 5 folder.
-
 
 
 * Do not
