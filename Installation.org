@@ -4,7 +4,7 @@
 1. Unzip the BGAnimations contents to _fallback/BGAnimations if you want it to appear in all themes. 
 If you want it to be per theme or to customize something (if you know what you're doing), you can use the bitEye.Spawn() function.
 
-. Unzip the Scripts folder in your StepMania 5 folder.
+2. Unzip the Scripts folder in your StepMania 5 folder.
 
 
 * Do not
