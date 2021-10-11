@@ -1,7 +1,7 @@
 
 * Do
 
-1. Unzip the BGAnimations contents to _fallback/BGAnimations if you want it to appear in all themes. 
+1. Unzip the _fallback folder and replace the one in your StepMania folder if you want bitEye to appear in all themes. 
  
  *Note:* If you want it to be per theme or to customize something (if you know what you're doing), you can use the bitEye.Spawn() function.
 
