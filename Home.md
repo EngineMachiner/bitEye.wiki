@@ -1,6 +1,3 @@
-Welcome to the BGA-RM-Tool wiki!
+Welcome to the bitEye Wiki!
 
-This tool is currently in development. 
-It previews the BGA's and RandomMovies in the ScreenEdit BG Change menu.
-
-Check Installation to know what to do and not do.
+Be sure to check Inputs and the Installation pages.
