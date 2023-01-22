@@ -1,12 +1,22 @@
 
 * Do
 
-1. Unzip the _fallback folder and replace the one in your StepMania folder if you want bitEye to appear in all themes. 
- 
- *Note:* If you want it to be per theme or to customize something (if you know what you're doing), you can use the bitEye.Spawn() function.
+1. Extract the Modules to _fallback (outfox) or bitEye folder (preOutfox) to the Scripts folder. 
+
+2. Add bitEye actors to _fallback *ScreenEdit* and *ScreenMiniMenuBackgroundChange* overlays:
+
+    *bitEye.spawn("EditNoteField")* -> ScreenEdit
+
+    *bitEye.spawn("OptionRow Window")* -> ScreenMiniMenuBackgroundChange.
+
+    Remember. If you're on *OutFox*, you need to LoadModule("bitEye/bitEye.lua"), like this to load the bitEye module:
+
+        =local bitEye = LoadModule("bitEye/bitEye.lua")
+        bitEye.spawn("EditNoteField")=
+
+    There's examples in the repository.
 
 
-2. Unzip the Scripts folder in your StepMania 5 folder.
 
 
 * Do not
