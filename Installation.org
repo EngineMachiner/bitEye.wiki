@@ -1,6 +1,8 @@
 
 * Do
 
+0. Pick the theme you want bitEye to appear (_fallback if you want it in all of them)
+
 1. Extract the Modules to _fallback (outfox) or bitEye folder (preOutfox) to the Scripts folder. 
 
 2. Add bitEye actors to _fallback *ScreenEdit* and *ScreenMiniMenuBackgroundChange* overlays:
